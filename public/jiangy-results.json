@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-14T14:51:48.489Z",
+  "checkedAt": "2026-12-15T15:11:04.280Z",
   "profile": {
     "name": "姜一辰",
     "englishName": "Yichen Jiang",
@@ -2640,7 +2640,7 @@
       "city": "北京市东城区地坛体育馆",
       "country": "CN",
       "date": "2025-12-31",
-      "event": "333",
+      "event": "3x3",
       "eventName": "三阶",
       "round": "第一轮",
       "format": "Mo3",
@@ -3383,7 +3383,7 @@
       "city": "湖北省武汉市蔡甸区融媒体中心（新福路8号）",
       "country": "CN",
       "date": "2025-08-23",
-      "event": "333",
+      "event": "3x3",
       "eventName": "三阶",
       "round": "第一轮",
       "format": "Mo3",
@@ -6775,7 +6775,7 @@
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "event-day-roster-skip",
+    "lastCheckMode": "idle-skip",
     "competitions": [
       {
         "id": "124",
