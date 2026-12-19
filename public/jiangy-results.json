@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-18T14:15:42.084Z",
+  "checkedAt": "2026-12-19T13:58:38.682Z",
   "profile": {
     "name": "姜一辰",
     "englishName": "Yichen Jiang",
@@ -7221,10 +7221,6 @@
     {
       "type": "warn",
       "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
-    },
-    {
-      "type": "warn",
-      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
     }
   ]
 }
