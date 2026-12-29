@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "checkedAt": "2026-12-28T14:26:10.105Z",
+  "checkedAt": "2026-12-29T20:54:47.279Z",
   "profile": {
     "name": "姜一辰",
     "englishName": "Yichen Jiang",
@@ -2631,6 +2631,44 @@
       "position": null,
       "medals": [],
       "official": "https://ss.sxmfxh.com/#/comp?id=1535"
+    },
+    {
+      "id": "ccs-8713900000000000488",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2025年中国魔方运动巡回赛系列活动 - 北京总决赛",
+      "city": "北京市东城区地坛体育馆",
+      "country": "CN",
+      "date": "2025-12-31",
+      "event": "all_around",
+      "eventName": "多项全能",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 4943,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000306/results"
+    },
+    {
+      "id": "ccs-8713900000000000320",
+      "source": "CCS",
+      "platform": "中国魔方运动数字平台",
+      "competition": "2025年中国魔方运动巡回赛系列活动 - 北京总决赛",
+      "city": "北京市东城区地坛体育馆",
+      "country": "CN",
+      "date": "2025-12-31",
+      "event": "pyram",
+      "eventName": "金字塔",
+      "round": "第一轮",
+      "format": "单次",
+      "attempts": [],
+      "best": 400,
+      "average": null,
+      "position": null,
+      "medals": [],
+      "official": "https://www.cubesports.cc/events/8710100000000000306/results"
     },
     {
       "id": "ccs-8713000000000002056",
@@ -6771,11 +6809,11 @@
         "endDate": "2025-08-24"
       }
     ],
-    "message": "已自动同步 2 条 CCS（棋牌中心）公开记录。"
+    "message": "已自动同步 4 条 CCS（棋牌中心）公开记录。"
   },
   "cca": {
     "status": "published",
-    "lastCheckMode": "event-day-roster-skip",
+    "lastCheckMode": "idle-skip",
     "competitions": [
       {
         "id": "124",
@@ -7213,5 +7251,18 @@
     ],
     "message": "已自动同步 9 场共 58 条 One魔方记录（中匈赛/SSL/地方与线上赛等）。"
   },
-  "notices": []
+  "notices": [
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000216 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000216/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000217 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000217/results"
+    },
+    {
+      "type": "warn",
+      "message": "CCS 赛事 8710100000000000401 暂未拉取（已保留历史缓存）：429 https://www.cubesports.cc/api/events/8710100000000000401/results"
+    }
+  ]
 }
